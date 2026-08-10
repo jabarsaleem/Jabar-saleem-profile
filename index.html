@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Jabar Saleem, a Technical Project Manager. Specializing in Agile delivery, cross-functional leadership, and scaling engineering execution.">
+    <title>Jabar Saleem | Technical Project Manager</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Background glowing decorative blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">&lt;</span>Jabar Saleem<span class="logo-accent">.pm /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#persona" class="nav-link">Persona</a></li>
+                    <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-secondary btn-sm">Get in Touch</a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Light/Dark Mode">
+                    <i data-lucide="sun" id="theme-icon"></i>
+                </button>
+                <button class="mobile-nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="badge"><i data-lucide="zap" class="icon-sm"></i> Available for Contracts</span>
+                    </div>
+                    <h1>Bridging Strategy & <span class="text-gradient">Engineering Execution</span></h1>
+                    <p class="hero-lead">Senior Technical Project Manager with 8+ years of experience leading cross-functional teams, optimizing sprint velocities, and delivering complex software systems on time and budget.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="hero-stat-item">
+                            <span class="stat-num">98%</span>
+                            <span class="stat-label">On-Time Delivery</span>
+                        </div>
+                        <div class="hero-stat-item">
+                            <span class="stat-num">15+</span>
+                            <span class="stat-label">Major Launches</span>
+                        </div>
+                        <div class="hero-stat-item">
+                            <span class="stat-num">$2.5M+</span>
+                            <span class="stat-label">Budget Managed</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">Explore Projects <i data-lucide="arrow-right"></i></a>
+                        <a href="#persona" class="btn btn-outline">Read Persona</a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="glass-card visual-card fade-in">
+                        <div class="card-header">
+                            <div class="window-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="card-title">Sprint Status: Active Sprint 24</span>
+                        </div>
+                        
+                        <div class="visual-body">
+                            <!-- Mini interactive visual timeline / progress tracker -->
+                            <div class="progress-track">
+                                <div class="track-info">
+                                    <span>Release v2.4.0 (Q3 Launch)</span>
+                                    <span class="text-accent">87% Complete</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 87%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="sprint-cards">
+                                <div class="sprint-card-item done">
+                                    <div class="sc-icon"><i data-lucide="check-circle-2"></i></div>
+                                    <div class="sc-details">
+                                        <p class="sc-title">Database Sharding Migration</p>
+                                        <span class="sc-meta">Completed by Dev Team</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="sprint-card-item current">
+                                    <div class="sc-icon spinner"><i data-lucide="refresh-cw"></i></div>
+                                    <div class="sc-details">
+                                        <p class="sc-title">Staging Validation & Load Testing</p>
+                                        <span class="sc-meta">QA Sync & Performance Tuning</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="sprint-card-item pending">
+                                    <div class="sc-icon"><i data-lucide="clock"></i></div>
+                                    <div class="sc-details">
+                                        <p class="sc-title">App Store/Play Store Submission</p>
+                                        <span class="sc-meta">Pending Deployment Docs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Persona Section -->
+        <section id="persona" class="persona-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">About Me</span>
+                    <h2>The Persona Behind the <span class="text-gradient">Process</span></h2>
+                    <p class="section-desc">I don't just manage projects; I cultivate trust, break down complex barriers, and build environments where developers can do their best work.</p>
+                </div>
+                
+                <div class="persona-grid">
+                    <div class="persona-img-container">
+                        <div class="glass-card img-card">
+                            <img src="assets/avatar.png" alt="Alex Mercer Portrait" class="persona-img">
+                            <div class="persona-signature">
+                                <h3>Jabar Saleem, PMP</h3>
+                                <p>Technical PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="persona-content">
+                        <h3>My Philosophy</h3>
+                        <p class="philosophy-text">"Software engineering is inherently creative. As a PM, my job is to act as a buffer for distraction, a translator of business objectives, and a champion of technical quality. I believe in agile adaptability over rigid dogma."</p>
+                        
+                        <div class="competencies-grid">
+                            <div class="comp-item">
+                                <div class="comp-icon"><i data-lucide="users"></i></div>
+                                <h4>Cross-functional Orchestration</h4>
+                                <p>Unifying product design, engineering, QA, and sales towards a single vision.</p>
+                            </div>
+                            
+                            <div class="comp-item">
+                                <div class="comp-icon"><i data-lucide="shield-alert"></i></div>
+                                <h4>Proactive Risk Mitigation</h4>
+                                <p>Identifying bottlenecks, resource constraints, and dependency blockers before they hit the critical path.</p>
+                            </div>
+                            
+                            <div class="comp-item">
+                                <div class="comp-icon"><i data-lucide="bar-chart-3"></i></div>
+                                <h4>Data-Driven Decisions</h4>
+                                <p>Leveraging velocity charts, burndown data, and throughput metrics to plan releases predictably.</p>
+                            </div>
+
+                            <div class="comp-item">
+                                <div class="comp-icon"><i data-lucide="message-square"></i></div>
+                                <h4>Stakeholder Alignment</h4>
+                                <p>Translating technical realities to executive stakeholders and business expectations to engineers.</p>
+                            </div>
+                        </div>
+
+                        <div class="skills-box">
+                            <h4>Methodologies & Tooling</h4>
+                            <div class="tags">
+                                <span class="tag">Scrum / Agile</span>
+                                <span class="tag">Kanban</span>
+                                <span class="tag">SAFe Agile</span>
+                                <span class="tag">Jira Software</span>
+                                <span class="tag">Confluence</span>
+                                <span class="tag">GitHub Enterprise</span>
+                                <span class="tag">Notion Workspace</span>
+                                <span class="tag">MS Project</span>
+                                <span class="tag">Figma Collaboration</span>
+                                <span class="tag">Jira</span>
+                                <span class="tag">Clickup</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive PM Dashboard Section -->
+        <section id="dashboard" class="dashboard-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Interactive Preview</span>
+                    <h2>Project Operations <span class="text-gradient">Dashboard</span></h2>
+                    <p class="section-desc">Experience a snapshot of how I track team metrics, plan product roadmaps, and optimize workflow efficiencies in real-time.</p>
+                </div>
+                
+                <div class="glass-card dashboard-wrapper">
+                    <!-- Dashboard Sidebar/Nav -->
+                    <div class="dash-sidebar">
+                        <div class="dash-logo">
+                            <i data-lucide="layout-dashboard"></i>
+                            <span>PM Workspace v2.0</span>
+                        </div>
+                        <ul class="dash-tabs">
+                            <li class="dash-tab active" data-tab="metrics">
+                                <i data-lucide="trending-up"></i> <span>Team Health & Velocity</span>
+                            </li>
+                            <li class="dash-tab" data-tab="roadmap">
+                                <i data-lucide="milestone"></i> <span>Interactive Roadmap</span>
+                            </li>
+                            <li class="dash-tab" data-tab="process">
+                                <i data-lucide="git-pull-request"></i> <span>Methodology Matcher</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Dashboard Content Areas -->
+                    <div class="dash-content-area">
+                        
+                        <!-- Tab 1: Metrics (Active) -->
+                        <div class="dash-pane active" id="pane-metrics">
+                            <div class="pane-header">
+                                <h3>Team Health & Velocity KPIs</h3>
+                                <p class="text-muted">Real live sprints tracking showing 15% increase in throughput.</p>
+                            </div>
+                            
+                            <div class="metrics-grid">
+                                <div class="metric-card">
+                                    <span class="m-title">Sprint Velocity</span>
+                                    <div class="m-val-row">
+                                        <span class="m-val">48 pts</span>
+                                        <span class="m-badge green"><i data-lucide="arrow-up-right"></i> +12%</span>
+                                    </div>
+                                    <p class="m-desc">Average over past 6 bi-weekly sprints.</p>
+                                </div>
+                                <div class="metric-card">
+                                    <span class="m-title">Sprint Commitment Reliability</span>
+                                    <div class="m-val-row">
+                                        <span class="m-val">94.2%</span>
+                                        <span class="m-badge green"><i data-lucide="arrow-up-right"></i> +2.5%</span>
+                                    </div>
+                                    <p class="m-desc">Target commitment vs. actually completed points.</p>
+                                </div>
+                                <div class="metric-card">
+                                    <span class="m-title">Defect Leakage Rate</span>
+                                    <div class="m-val-row">
+                                        <span class="m-val">1.8%</span>
+                                        <span class="m-badge green"><i data-lucide="arrow-down"></i> -0.6%</span>
+                                    </div>
+                                    <p class="m-desc">Bugs found in prod vs. during testing cycle.</p>
+                                </div>
+                            </div>
+
+                            <div class="chart-container-card">
+                                <h4>Sprint Burnup Chart (Sprint 24)</h4>
+                                <div class="burnup-chart">
+                                    <!-- A mock CSS chart that looks premium -->
+                                    <div class="chart-axis-y">
+                                        <span>50pt</span>
+                                        <span>35pt</span>
+                                        <span>20pt</span>
+                                        <span>0pt</span>
+                                    </div>
+                                    <div class="chart-area-visual">
+                                        <!-- Ideal Guideline (Dotted diagonal) -->
+                                        <div class="guide-line"></div>
+                                        <!-- Actual Progress Line -->
+                                        <svg class="chart-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+                                            <path d="M0,90 L20,75 L40,55 L60,40 L80,20 L100,10" fill="none" stroke="var(--accent-teal)" stroke-width="3" />
+                                            <path d="M0,90 L20,75 L40,55 L60,40 L80,20 L100,10 L100,100 L0,100 Z" fill="url(#chart-grad)" opacity="0.1" />
+                                            <defs>
+                                                <linearGradient id="chart-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                    <stop offset="0%" stop-color="var(--accent-teal)" />
+                                                    <stop offset="100%" stop-color="transparent" />
+                                                </linearGradient>
+                                            </defs>
+                                        </svg>
+                                        <div class="chart-points">
+                                            <span class="pt" style="left: 0%; top: 90%;"></span>
+                                            <span class="pt" style="left: 20%; top: 75%;"></span>
+                                            <span class="pt" style="left: 40%; top: 55%;"></span>
+                                            <span class="pt" style="left: 60%; top: 40%;"></span>
+                                            <span class="pt" style="left: 80%; top: 20%;"></span>
+                                            <span class="pt current" style="left: 100%; top: 10%;"></span>
+                                        </div>
+                                    </div>
+                                    <div class="chart-axis-x">
+                                        <span>Mon</span>
+                                        <span>Wed</span>
+                                        <span>Fri</span>
+                                        <span>Mon</span>
+                                        <span>Wed</span>
+                                        <span>Fri (Release)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 2: Interactive Gantt/Roadmap -->
+                        <div class="dash-pane" id="pane-roadmap">
+                            <div class="pane-header">
+                                <h3>Interactive Strategic Roadmap (2026)</h3>
+                                <p class="text-muted">Interactive view of high-level initiatives. Hover or click rows for scope.</p>
+                            </div>
+                            
+                            <div class="gantt-chart">
+                                <div class="gantt-header-months">
+                                    <div class="g-col-header">Q1</div>
+                                    <div class="g-col-header">Q2</div>
+                                    <div class="g-col-header">Q3</div>
+                                    <div class="g-col-header">Q4</div>
+                                </div>
+                                <div class="gantt-grid-body">
+                                    <!-- Row 1 -->
+                                    <div class="gantt-row">
+                                        <div class="g-row-title">API Gateway Migration</div>
+                                        <div class="g-row-timeline">
+                                            <div class="g-bar bg-blue" style="left: 0%; width: 45%;" data-scope="Migration of 42 core microservices to centralized Gateway. Reduced latency by 60ms and consolidated auth protocols.">
+                                                <span>In Production</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Row 2 -->
+                                    <div class="gantt-row">
+                                        <div class="g-row-title">Mobile App Rewrite (Swift/Kotlin)</div>
+                                        <div class="g-row-timeline">
+                                            <div class="g-bar bg-purple" style="left: 25%; width: 55%;" data-scope="Complete native rewrite. Key challenges: Syncing offline storage and migration of 120k active local DB records without downtime.">
+                                                <span>Beta Testing</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Row 3 -->
+                                    <div class="gantt-row">
+                                        <div class="g-row-title">GDPR/CCPA Compliance Audit</div>
+                                        <div class="g-row-timeline">
+                                            <div class="g-bar bg-teal" style="left: 60%; width: 25%;" data-scope="Data mapping, automated erasure pipelines, consent manager deployment. Audited by third party with 100% compliance.">
+                                                <span>Underway</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Row 4 -->
+                                    <div class="gantt-row">
+                                        <div class="g-row-title">Predictive Analytics Dashboard</div>
+                                        <div class="g-row-timeline">
+                                            <div class="g-bar bg-grey" style="left: 80%; width: 20%;" data-scope="Integrating machine learning model forecasting client churn. Kick-off scheduled for early Q4.">
+                                                <span>Backlog Draft</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div id="gantt-tooltip" class="glass-card gantt-tooltip">
+                                <i data-lucide="info" class="icon-sm text-accent"></i>
+                                <div>
+                                    <h5 id="tooltip-title">Initiative Scope Details</h5>
+                                    <p id="tooltip-desc">Hover over any roadmap timeline bar to view the strategic details, challenges, and success metrics.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 3: Methodology Matcher -->
+                        <div class="dash-pane" id="pane-process">
+                            <div class="pane-header">
+                                <h3>Methodology Selection Engine</h3>
+                                <p class="text-muted">A project manager must select the right tool for the job. Select parameters to match your project.</p>
+                            </div>
+                            
+                            <div class="selector-grid">
+                                <div class="selection-controls">
+                                    <div class="control-group">
+                                        <label>Project Scope Definition</label>
+                                        <div class="selector-btn-group" data-param="scope">
+                                            <button class="selector-option active" data-val="highly-dynamic">Highly Dynamic (Evolving)</button>
+                                            <button class="selector-option" data-val="fixed">Strict / Well-Defined</button>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="control-group">
+                                        <label>Time-to-Market Priority</label>
+                                        <div class="selector-btn-group" data-param="speed">
+                                            <button class="selector-option active" data-val="ultra-fast">Continuous Releases</button>
+                                            <button class="selector-option" data-val="scheduled">Fixed Schedules (Monthly/Qtr)</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="control-group">
+                                        <label>Regulatory/Compliance Overhead</label>
+                                        <div class="selector-btn-group" data-param="compliance">
+                                            <button class="selector-option" data-val="low">Standard Web/SaaS</button>
+                                            <button class="selector-option active" data-val="high">Strict (Healthcare, FinTech)</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="selection-output glass-card border-accent">
+                                    <h4 class="engine-title">Matched Methodology</h4>
+                                    <div class="methodology-badge">
+                                        <i data-lucide="compass" class="icon-lg"></i>
+                                        <span id="methodology-name">Agile Scrum / Kanban Hybrid</span>
+                                    </div>
+                                    <p id="methodology-explanation">Ideal for projects with changing requirements, but requires light governance and regulatory checklists during continuous integration.</p>
+                                    
+                                    <div class="engine-metrics">
+                                        <div class="engine-metric">
+                                            <span>Est. Delivery Speed</span>
+                                            <strong id="speed-indicator">High</strong>
+                                        </div>
+                                        <div class="engine-metric">
+                                            <span>Risk Index</span>
+                                            <strong id="risk-indicator">Low-Medium</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Case Studies</span>
+                    <h2>Featured Project <span class="text-gradient">Deliveries</span></h2>
+                    <p class="section-desc">Real-world execution case studies demonstrating technical oversight, problem-solving, and outcome delivery.</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_saas.png" alt="SaaS Migration Dashboard" class="project-img">
+                            <div class="project-overlay">
+                                <span class="badge badge-featured">Methodology: Scrum</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span><i data-lucide="calendar"></i> 6 Months</span>
+                                <span><i data-lucide="users"></i> 14 Engineers</span>
+                            </div>
+                            <h3>SaaS Platform Infrastructure Migration</h3>
+                            <p class="project-desc">Led the end-to-end migration of a legacy multi-tenant SaaS platform to a modern serverless AWS infrastructure, minimizing service disruption.</p>
+                            
+                            <div class="star-method">
+                                <div class="star-item">
+                                    <strong>Situation:</strong> Monolithic database locks causing 5% checkout failure rates.
+                                </div>
+                                <div class="star-item">
+                                    <strong>Action:</strong> Implemented blue-green routing, decoupled core services, and established QA-staging load testing cycles.
+                                </div>
+                                <div class="star-item">
+                                    <strong>Result:</strong> Zero unscheduled downtime, database cost reduced by 40%, and page load speeds increased by 55%.
+                                </div>
+                            </div>
+
+                            <div class="project-tags">
+                                <span class="tag-sm">AWS Cloud</span>
+                                <span class="tag-sm">PostgreSQL</span>
+                                <span class="tag-sm">Infrastructure</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_mobile.png" alt="Mobile App UI" class="project-img">
+                            <div class="project-overlay">
+                                <span class="badge badge-featured">Methodology: Lean Kanban</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span><i data-lucide="calendar"></i> 4 Months</span>
+                                <span><i data-lucide="users"></i> 8 Team Members</span>
+                            </div>
+                            <h3>FinTech Mobile App Redesign & Launch</h3>
+                            <p class="project-desc">Orchestrated the product rewrite and feature rollout for a core mobile savings application, aiming for a streamlined onboarding flow.</p>
+                            
+                            <div class="star-method">
+                                <div class="star-item">
+                                    <strong>Situation:</strong> Onboarding drop-off at 45% due to long identity verification steps.
+                                </div>
+                                <div class="star-item">
+                                    <strong>Action:</strong> Facilitated design sprints to redesign flows, integrated automated KYC APIs, and run progressive user trials.
+                                </div>
+                                <div class="star-item">
+                                    <strong>Result:</strong> Reduced onboarding completion time from 15 minutes to 3 minutes; churn dropped to 12%.
+                                </div>
+                            </div>
+
+                            <div class="project-tags">
+                                <span class="tag-sm">Mobile UI</span>
+                                <span class="tag-sm">KYC Integrations</span>
+                                <span class="tag-sm">User Experience</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_api.png" alt="Global API network" class="project-img">
+                            <div class="project-overlay">
+                                <span class="badge badge-featured">Methodology: SAFe / Scrum of Scrums</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span><i data-lucide="calendar"></i> 9 Months</span>
+                                <span><i data-lucide="users"></i> 3 Distributed Teams</span>
+                            </div>
+                            <h3>Enterprise Global Payment Gateway Integration</h3>
+                            <p class="project-desc">Coordinated three engineering squads across different time zones to integrate international banking APIs and satisfy localized compliance audits.</p>
+                            
+                            <div class="star-method">
+                                <div class="star-item">
+                                    <strong>Situation:</strong> Multi-region currency handling lacked standardization, creating high bookkeeping errors.
+                                </div>
+                                <div class="star-item">
+                                    <strong>Action:</strong> Designed strict interface contracts, implemented API mock environments, and established daily cross-syncs.
+                                </div>
+                                <div class="star-item">
+                                    <strong>Result:</strong> Unified global checkout, processing $800k daily transactions. Bookkeeping discrepancy reduced to 0.01%.
+                                </div>
+                            </div>
+
+                            <div class="project-tags">
+                                <span class="tag-sm">APIs</span>
+                                <span class="tag-sm">Global Compliance</span>
+                                <span class="tag-sm">FinTech</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2>Let's build something <span class="text-gradient">exceptional</span> together.</h2>
+                    <p class="contact-lead">Have a challenging technical product to deliver, an engineering team that needs structure, or a process optimization requirement? Reach out, and let's talk execution.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="cd-icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <span class="cd-label">Send an Email</span>
+                                <a href="mailto:jabzahmy@gmail.com" class="cd-value">jabzahmy@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="cd-icon"><i data-lucide="linkedin"></i></div>
+                            <div>
+                                <span class="cd-label">Professional Network</span>
+                                <a href="https://linkedin.com/in/jabar-saleem" target="_blank" rel="noopener" class="cd-value">linkedin.com/in/jabar-saleem</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="cd-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <span class="cd-label">Current Location</span>
+                                <span class="cd-value">Lahore , Pakistan (Hybrid / Remote)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <div class="glass-card form-card">
+                        <h3>Send a Message</h3>
+                        <p class="text-muted">Response within 24 hours guaranteed.</p>
+                        
+                        <form id="contact-form" novalidate>
+                            <div class="input-group">
+                                <label for="form-name">Name</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="user" class="input-icon"></i>
+                                    <input type="text" id="form-name" placeholder="John Doe" required>
+                                </div>
+                                <span class="error-msg" id="name-error">Please enter your name.</span>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="form-email">Email Address</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="mail" class="input-icon"></i>
+                                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                                </div>
+                                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="form-message">Message</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="message-square" class="input-icon align-top"></i>
+                                    <textarea id="form-message" rows="5" placeholder="Tell me about your team or project details..." required></textarea>
+                                </div>
+                                <span class="error-msg" id="message-error">Please enter your message.</span>
+                            </div>
+
+                            <div class="input-group" id="attachment-input-group">
+                                <label for="form-attachment">Attachment <span class="label-hint">(Optional — PDF or Image, Max 10MB)</span></label>
+                                <div class="file-upload-wrapper" id="file-drop-zone">
+                                    <input type="file" id="form-attachment" accept="image/*,application/pdf,.pdf" class="file-input">
+                                    <div class="file-dummy" id="file-dummy-trigger">
+                                        <div class="file-icon-box">
+                                            <i data-lucide="paperclip" id="file-box-icon"></i>
+                                        </div>
+                                        <div class="file-text-wrapper">
+                                            <span class="file-title" id="file-title-text">Click or drag file to attach</span>
+                                            <span class="file-subtitle" id="file-subtitle-text">Images (PNG, JPG, SVG) or PDF up to 10MB</span>
+                                        </div>
+                                        <button type="button" class="file-remove-btn" id="file-remove-btn" style="display: none;" title="Remove attachment">
+                                            <i data-lucide="x"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <span class="error-msg" id="attachment-error">File size exceeds 10MB or format is not supported.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                                Send Message <i data-lucide="send"></i>
+                            </button>
+                        </form>
+
+                        <!-- Toast success element inside card -->
+                        <div class="success-message glass-card" id="form-success">
+                            <div class="success-icon"><i data-lucide="check"></i></div>
+                            <h4>Message Received!</h4>
+                            <p>Thank you for reaching out, Jabar Saleem will be in touch with you shortly.</p>
+                            <button class="btn btn-secondary btn-sm" id="success-close-btn">Send Another</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Jabar Saleem. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+                <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Logic -->
+    <script src="app.js"></script>
+    <script>
+        // Initialize Lucide icons on page load
+        lucide.createIcons();
+    </script>
+</body>
+</html>
